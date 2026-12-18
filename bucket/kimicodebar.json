@@ -1,13 +1,13 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "1.12.0",
+    "version": "1.13.0",
     "description": "Windows system tray app that monitors Kimi Code usage quotas and alerts before they run out",
     "homepage": "https://github.com/JYH1878/KimiCodeBar-Windows",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/JYH1878/KimiCodeBar-Windows/releases/download/v1.12.0/KimiCodeBar_1.12.0_x64-portable.zip",
-            "hash": "eed8896fd13015f398f86bf03e298213de59d4727fa26fa242d6ef7694674181"
+            "url": "https://github.com/JYH1878/KimiCodeBar-Windows/releases/download/v1.13.0/KimiCodeBar_1.13.0_x64-portable.zip",
+            "hash": "19b8427c27dbf7dc28df8e5f021c0764e97d158430dc0cf68f0297ff0d56ac21"
         }
     },
     "bin": "kimicodebar.exe",
